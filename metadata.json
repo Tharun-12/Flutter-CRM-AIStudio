@@ -1,0 +1,6 @@
+{
+  "name": "VyaparChat CRM",
+  "description": "Company-oriented WhatsApp CRM and Business Relationship Management application for managing leads, customers, WhatsApp conversations, follow-ups, invoices, payments, and teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
